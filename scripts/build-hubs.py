@@ -55,7 +55,7 @@ const w=list.filter(x=>rec[x.id]?.pending??((rec[x.id]?.bad||0)>0)).length,a=r.q
 write('micro/115-1/index.html',
       '<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
       f'<title>病理切片・115-1</title><style>{CSS}</style><body><header><div><nav aria-label="位置">'
-      f'<a href="{NOTES}">筆記首頁</a><a href="{NOTES}pathology/">病理</a><a href="{NOTES}pathology/lab/">實驗</a></nav>'
+      f'<a href="{NOTES}">筆記首頁</a><a href="{NOTES}pathology/">病理</a><a href="{NOTES}pathology/lab/">實驗</a><a href="../115-2/">115-2 切片</a></nav>'
       '<h1>病理切片・115-1</h1><p>Micro · 三次切片考試的學習、刷題與導讀</p></div></header>'
       f'<main>{rows}</main>{SCRIPT}</body></html>')
 
